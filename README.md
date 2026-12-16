@@ -1,5 +1,10 @@
-## Hi there 👋
+## Hi, I'm John Michael Manalang
 
+I'm a Computer Science student at **UC Santa Barbara** (sophomore standing) building core programming fundamentals in **C** and **Python**, while exploring backend systems, cloud infrastructure, and security.
+
+- Currently working on Linux fundamentals (*OverTheWire: Bandit*) and a Python/FastAPI project
+- B.S. in Computer Science @ UC Santa Barbara
+- Connect with me on [LinkedIn](https://www.linkedin.com/in/johnmichaelmanalang/)
 <!--
 **jmmanalang/jmmanalang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
